@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Qdrant local storage
+qdrant_data/
+pvt/
+qdrant_storage/
+.DS_Store
